@@ -1,3 +1,7 @@
 fastapi==0.115.6
 uvicorn==0.34.0
 httpx==0.28.1
+mcp==1.30.0
+python-dotenv==1.2.5
+# Keep MCP's SSE dependency compatible with the Part 3A FastAPI version.
+sse-starlette==3.0.3
